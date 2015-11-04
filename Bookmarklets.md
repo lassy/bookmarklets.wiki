@@ -4,4 +4,4 @@
 
 ## Twitter動画
 
-    javascript:(function(){var config=jQuery.parseJSON($('iframe').eq(0).contents().find('div#ExternalIframeContainer').attr('data-player-config')); window.location=config.playlist[0].source;})()
+    javascript:(function(){var config=jQuery.parseJSON($('iframe').eq(0).contents().find('div#ExternalIframeContainer').attr('data-player-config')); window.open(config.playlist[0].source, '_blank');})()
