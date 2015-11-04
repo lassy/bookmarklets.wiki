@@ -1,0 +1,1 @@
+[Twitter動画](javascript:(function(){window.open(document.getElementById('vjs_video_3').firstChild.getAttribute('src'),'_blank')}()))
