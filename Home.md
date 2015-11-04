@@ -1,1 +1,1 @@
-[Twitter動画](javascript:(function(){window.open(document.getElementById('vjs_video_3').firstChild.getAttribute('src'),'_blank')}()))
+[Twitter動画](javascript:(function(){var a=jQuery.parseJSON($('iframe').eq(0).contents().find('div#ExternalIframeContainer').attr('data-player-config')); window.location=a.playlist[0].source;})();)
