@@ -4,7 +4,7 @@
 
 ## Twitter動画
 
-    javascript:(function(){window.open(jQuery.parseJSON($('iframe').eq(0).contents().find('div#ExternalIframeContainer').attr('data-player-config')).playlist[0].source, '_blank');}())
+    javascript:(function(){window.open(jQuery.parseJSON($("iframe[id^='xdm_']").last().contents().find('div#ExternalIframeContainer').attr('data-player-config')).playlist[0].source, '_blank');}())
 
 ## LoGiRL画像
 
